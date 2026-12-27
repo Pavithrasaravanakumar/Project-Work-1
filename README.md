@@ -1,13 +1,13 @@
-CloudGuardian: Bounded, Explainable Decision Support for Cloud Incidents
+### CloudGuardian: Bounded, Explainable Decision Support for Cloud Incidents
 A vendor-neutral, simulation-based operational reasoning framework and interactive visual dashboard that organizes cloud incident response into seven inspectable stages—combining telemetry evidence, bounded dependency context, recovery readiness, business impact, and hard policy constraints to produce explainable recommendations.
 
 Live Interactive Dashboard: https://cloudguardian-ai.streamlit.app/
 Core Source Repository: https://github.com/vikamuhan-reddy/cloudguardian
 
-About
+### About
 Cloud services emit metrics, logs, traces, configuration states, and events across interdependent resources. Existing monitoring and anomaly-detection tools excel at flagging abnormal signals, yet deciding how to respond—scale, restart, fail over, roll back, monitor, or escalate—also requires weighing downstream dependencies, recovery safety, business impact, and organizational policy.
 
-CloudGuardian addresses this decision-support gap with a deterministic, resource-centric, seven-stage pipeline (g1–g7):
+**CloudGuardian** addresses this decision-support gap with a deterministic, resource-centric, seven-stage pipeline (g1–g7):
 
 g1 · Evidence Extraction — normalizes target and bounded k-hop neighbor telemetry, declared status, distances, edges, and events.
 g2 · Situation Assessment — classifies target severity (NORMAL, WARNING, DEGRADED, CRITICAL) from configured thresholds and effective status.
