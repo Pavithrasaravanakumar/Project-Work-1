@@ -69,7 +69,8 @@ streamlit run app.py
 
 ## System Architecture
 
-![CloudGuardian Seven-Stage System Architecture](./img/system_architecture.png)
+<img width="3190" height="1298" alt="image" src="https://github.com/user-attachments/assets/7cecf9c5-f4d2-4692-8f7d-c0b800b209e0" />
+
 
 ---
 
@@ -77,19 +78,22 @@ streamlit run app.py
 
 #### Output1 - Interactive Dashboard Landing Page (Start Here)
 
-![CloudGuardian Dashboard Start Here](./img/output1_dashboard_home.png)
+<img width="1920" height="970" alt="image" src="https://github.com/user-attachments/assets/d020b0fa-1ef4-4b50-a760-42805417bd00" />
+
 
 #### Output2 - Live Walkthrough: Interactive Dependency Map & Bounded Search Zone (`k = 2`)
+<img width="1920" height="970" alt="image" src="https://github.com/user-attachments/assets/5f11b82f-a1f6-4ec3-92a3-43f8ea756c7c" />
 
-![CloudGuardian Live Dependency Map](./img/output2_dependency_map.png)
 
 #### Output3 - Research Results: Stage Ablation & ±10% Threshold Cutoff Sensitivity
 
-![CloudGuardian Ablation and Sensitivity](./img/output3_ablation_sensitivity.png)
+<img width="1920" height="970" alt="image" src="https://github.com/user-attachments/assets/a9c95ef2-dbca-41ae-ae6a-9a2aaf3ee4e4" />
+
 
 #### Output4 - Experiment Summary Figure (Ablation & Cutoff Sensitivity)
 
-![RQ5 Ablation and Sensitivity Figure](./img/rq5_ablation_sensitivity.png)
+<img width="3600" height="1440" alt="image" src="https://github.com/user-attachments/assets/c5223feb-e49c-4d8d-aa1f-3cbd570d4c68" />
+
 
 ### Key Measured Metrics (Simulation-Based)
 
